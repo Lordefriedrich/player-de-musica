@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+
+body{
+    margin: 0;
+    padding: 20px;
+    background-image:url('gargantua.png');
+    background-repeat: no-repeat;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    gap: 20px;
+    background: rgb(5, 16, 172);
+    background-position-x: right;
+    border-radius: 15px;
+    padding: 20px;
+    border: 2px solid rgb(97, 11, 155);
+}
+.tocador-de-música{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    border-radius: 15px;
+    border: 2px solid rgb(148, 9, 202);
+}
+.área-vinil{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 20px;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+.vinil{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-image: url('vinyl.png');
+    background-repeat: no-repeat;
+    background-size: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.vinil.playing{
+    animation-play-state: running;
+}
+@keyframes rotate{
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+.foto-álbum{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    
+}
+.controles{
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+button {
+    background: white;
+    color: rgb(0, 0, 0);
+    border-radius: 50%;
+    border: 1px solid black;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    display: flex;
+}
+
+.btn-prev {
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+    padding-top: 3px;
+}
+
+.play-pause {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 7px;
+
+}
+
+.btn-next {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 4px;
+    padding-left: 8px;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    column-rule-style: dashed;
+}
